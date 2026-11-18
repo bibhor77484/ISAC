@@ -38,6 +38,13 @@
 	<bsdf type="itu-radio-material" id="mat-brick">
         <string name="type" value="brick"/>
 	</bsdf>
+	<bsdf type="radio-material" id="mat-human_skin" name="mat-human_skin">
+		<float name="relative_permittivity" value="38.378"/>
+		<float name="conductivity" value="4.5421"/>
+		<float name="scattering_coefficient" value="0.053"/>
+		<float name="thickness" value="0.1"/>
+	</bsdf>
+	
 
 <!-- Emitters -->
 
@@ -50,9 +57,9 @@
 		<ref id="mat-medium_dry_ground" name="bsdf"/>
 	</shape>
 	<shape type="ply" id="elm__4" name="elm__4">
-		<string name="filename" value="meshes/Cube.ply"/>
+		<string name="filename" value="meshes/human.ply"/>
 		<boolean name="face_normals" value="true"/>
-		<ref id="mat-plywood" name="bsdf"/>
+		<ref id="mat-human_skin" name="bsdf"/>
 	</shape>
 	<shape type="ply" id="elm__6" name="elm__6">
 		<string name="filename" value="meshes/map_osm_buildings-concrete.ply"/>
