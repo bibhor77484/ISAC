@@ -1,0 +1,68 @@
+{
+ "run": "scene3_human_fr1",
+ "frequency_hz": 6000000000.0,
+ "wavelength_m": 0.04996540769934654,
+ "los_m": 30.0,
+ "leg_tx_m": 21.22963082580571,
+ "leg_rx_m": 21.22963082580571,
+ "excess_m": 12.45926165161142,
+ "bistatic_deg": 89.91136385229603,
+ "specular_incidence_deg": 44.95568192614802,
+ "fresnel_te_db": -1.9159951211775033,
+ "fresnel_tm_db": -3.826027903661463,
+ "penetration_depth_mm": 7.350343479186101,
+ "diffuse_power_fraction": 0.002809,
+ "echo_az_rx_local_deg": -45.00000500895613,
+ "echo_el_rx_local_deg": -2.2541286786095065,
+ "analytic_doppler_hz": -39.59473247053969,
+ "los_power_db": -77.55330657958984,
+ "echo_power_db": -141.494384765625,
+ "echo_paths": 23,
+ "echo_kinds": {
+  "diffuse": 19,
+  "diffuse -> specular": 1,
+  "specular -> diffuse": 3
+ },
+ "echo_excess_ns": [
+  40.81150706269909,
+  41.98054881499047
+ ],
+ "sionna_doppler_hz_mean": -39.406146008035414,
+ "excess_ns": 41.559623396567964,
+ "fspl_los_db": 77.5532336659446,
+ "materials": {
+  "fr1": {
+   "frequency_hz": 6000000000.0,
+   "relative_permittivity": 38.378,
+   "conductivity": 4.5421,
+   "scattering_coefficient": 0.053,
+   "penetration_depth_mm": 7.350343479186101,
+   "gabriel_check": [
+    38.37753623870727,
+    4.542159339047141
+   ]
+  },
+  "fr3": {
+   "frequency_hz": 15000000000.0,
+   "relative_permittivity": 28.127,
+   "conductivity": 14.631,
+   "scattering_coefficient": 0.133,
+   "penetration_depth_mm": 2.0083446989912024,
+   "gabriel_check": [
+    28.12681031603439,
+    14.63096858068169
+   ]
+  },
+  "fr2": {
+   "frequency_hz": 28000000000.0,
+   "relative_permittivity": 18.714,
+   "conductivity": 26.187,
+   "scattering_coefficient": 0.248,
+   "penetration_depth_mm": 0.9494741219858098,
+   "gabriel_check": [
+    18.713867130001653,
+    26.18778049249626
+   ]
+  }
+ }
+}
